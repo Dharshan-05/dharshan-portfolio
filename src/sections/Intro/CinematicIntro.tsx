@@ -129,7 +129,7 @@ export const CinematicIntro: React.FC<CinematicIntroProps> = ({ onComplete, forc
           }`}
         >
           <div className="text-xs font-mono tracking-[0.3em] text-silver-dim uppercase">
-            SYS.BOOT // KERNEL 2026
+            PORTFOLIO BOOT // 2026
           </div>
           <h1 className="text-3xl sm:text-4xl font-display font-extrabold text-silver-specular tracking-wider text-metallic">
             DHARSHAN S
@@ -142,7 +142,7 @@ export const CinematicIntro: React.FC<CinematicIntroProps> = ({ onComplete, forc
         {/* Micro Telemetry Bar */}
         <div className="absolute -bottom-16 flex items-center gap-2 text-[10px] font-mono text-silver-dim">
           <span className="w-1.5 h-1.5 rounded-full bg-crimson-vibrant animate-ping" />
-          <span>INITIALIZING THE OBSIDIAN ARCHIVE...</span>
+          <span>INITIALIZING PORTFOLIO...</span>
         </div>
       </div>
     </div>

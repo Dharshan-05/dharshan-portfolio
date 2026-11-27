@@ -150,7 +150,7 @@ export const AboutSection: React.FC = () => {
             DOCUMENTED TECHNICAL HIGHLIGHTS & BENCHMARKS
           </h3>
           <p className="text-sm font-sans text-silver-subtle mt-1 max-w-3xl">
-            Candidate achievements documented in the public GitHub profile README (`Dharshan-05`). Qualified transparently with honest audit provenance.
+            Candidate achievements documented in the public GitHub profile README (Dharshan-05). Qualified transparently with honest audit provenance.
           </p>
         </div>
 

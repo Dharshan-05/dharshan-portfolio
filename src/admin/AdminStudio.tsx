@@ -131,10 +131,10 @@ export const AdminStudio: React.FC<AdminStudioProps> = ({ onExit }) => {
             <div>
               <div className="flex items-center gap-2">
                 <span className="font-display font-bold text-sm text-silver-specular tracking-wider">
-                  DHARSHAN<span className="text-crimson-laser">.SYS</span>
+                  DHARSHAN <span className="text-crimson-laser">S</span>
                 </span>
                 <span className="text-[10px] font-mono px-2 py-0.5 rounded border border-silver-dim/20 bg-black-surface text-silver-muted uppercase">
-                  OBSIDIAN CONTENT STUDIO
+                  PRIVATE CONTENT STUDIO
                 </span>
               </div>
               <div className="text-[11px] font-mono flex items-center gap-2 mt-0.5">

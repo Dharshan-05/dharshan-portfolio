@@ -116,7 +116,7 @@ export const CapabilitiesSection: React.FC = () => {
         <div className="flex items-center gap-3">
           <div className="w-2.5 h-2.5 rounded-full bg-crimson-laser animate-pulse shadow-[0_0_10px_#ED244D]" />
           <span className="text-xs font-mono text-silver-bright font-semibold">
-            DHARSHAN.SYS ARCHITECTURAL CONSTELLATION
+            TECHNICAL CAPABILITIES CONSTELLATION
           </span>
         </div>
         <span className="text-xs font-mono text-silver-dim">

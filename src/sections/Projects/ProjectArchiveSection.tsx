@@ -223,10 +223,10 @@ export const ProjectArchiveSection: React.FC = () => {
       <div className="mt-16 p-8 rounded-2xl border border-silver-dim/20 bg-black-deep/80 text-center space-y-4 max-w-3xl mx-auto">
         <FolderGit2 className="w-8 h-8 text-crimson-laser mx-auto" />
         <h4 className="text-xl font-display font-bold text-silver-specular">
-          LOOKING FOR ALL 24 PUBLIC REPOSITORIES?
+          LOOKING FOR ALL 26 PUBLIC REPOSITORIES?
         </h4>
         <p className="text-xs sm:text-sm font-mono text-silver-subtle max-w-xl mx-auto">
-          Every repository is indexed in Dharshan S's public GitHub portfolio archive at `github.com/Dharshan-05`.
+          Every repository is indexed in Dharshan S's public GitHub portfolio at github.com/Dharshan-05.
         </p>
         <a
           href={SOCIAL_LINKS.githubRepositories}
@@ -235,7 +235,7 @@ export const ProjectArchiveSection: React.FC = () => {
           className="inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-crimson-dark border border-crimson-laser text-silver-specular font-mono text-xs font-semibold tracking-wider hover:bg-crimson-vibrant hover:shadow-[0_0_25px_rgba(220,20,60,0.5)] transition-all select-none"
         >
           <GithubIcon className="w-4 h-4" />
-          <span>VIEW ALL 24 REPOSITORIES ON GITHUB</span>
+          <span>VIEW ALL 26 REPOSITORIES ON GITHUB</span>
           <ArrowUpRight className="w-3.5 h-3.5" />
         </a>
       </div>

@@ -57,13 +57,13 @@ export interface CandidateCertification {
 
 export const PORTFOLIO_CONFIG = {
   brand: {
-    systemName: 'DHARSHAN.SYS',
+    systemName: 'DHARSHAN S',
     ownerName: 'Dharshan S',
     primaryTagline: 'BUILDING INTELLIGENT DIGITAL SYSTEMS.',
     preferredStatement: 'I BUILD. I EXPLORE. I ENGINEER.',
     positioningLine: 'BUILDING SCALABLE FULL-STACK APPLICATIONS. EXPLORING MACHINE LEARNING. ENGINEERING EXPLAINABLE AI SYSTEMS.',
     heroDescription: 'An AI & Data Science student exploring the intersection of full-stack engineering, machine learning and intelligent software systems.',
-    websiteTitle: 'DHARSHAN.SYS — The Obsidian Archive | Dharshan S | Full-Stack & AI Developer',
+    websiteTitle: 'Dharshan S — Full-Stack & AI Developer',
   },
 
   about: {
@@ -186,7 +186,7 @@ I am continuously expanding my technical skills by developing projects and learn
         category: 'frontend',
         status: 'WORKING WITH',
         description: 'Utility-first layout modeling, responsive design breakpoints, and strict design token enforcement.',
-        projects: ['TriMonarch ERP', 'DealFlow360', 'DHARSHAN.SYS'],
+        projects: ['TriMonarch ERP', 'DealFlow360', 'dharshan-portfolio'],
       },
       {
         id: 'fe-vite',
@@ -245,8 +245,8 @@ I am continuously expanding my technical skills by developing projects and learn
         name: 'SQLite',
         category: 'database',
         status: 'PROJECT EXPERIENCE',
-        description: 'Embedded serverless SQL persistence with Prisma ORM for reproducible local development and tests.',
-        projects: ['PayPilot-AI'],
+        description: 'Embedded relational SQL persistence with Prisma ORM and raw SQLite3 bindings for fast local development.',
+        projects: ['PayPilot-AI', 'social-media'],
       },
       {
         id: 'db-redis',
@@ -257,20 +257,20 @@ I am continuously expanding my technical skills by developing projects and learn
         projects: ['Explainable AI Banking Fraud Detection'],
       },
       {
-        id: 'db-mongodb',
-        name: 'MongoDB',
+        id: 'db-orm',
+        name: 'Prisma / Drizzle / SQLAlchemy',
         category: 'database',
         status: 'PROJECT EXPERIENCE',
-        description: 'Document-oriented database modeling, JSON collections, and schema flexibility for social feeds.',
-        projects: ['social-media'],
+        description: 'Type-safe database schema migrations, relational modeling, and ORM query execution across TypeScript and Python.',
+        projects: ['PayPilot-AI', 'Discipline-Committee-Management-System', 'DealFlow360'],
       },
       {
         id: 'db-supabase',
         name: 'Supabase',
         category: 'database',
         status: 'PROJECT EXPERIENCE',
-        description: 'Backend-as-a-service with managed PostgreSQL, row-level security policies, and instant realtime subscriptions.',
-        projects: ['EcoSphere AI'],
+        description: 'Backend-as-a-service with managed PostgreSQL, row-level security policies, and realtime subscriptions.',
+        projects: ['EcoSphere AI', 'gnaazh-studio'],
       },
 
       // AI & ML
@@ -288,15 +288,15 @@ I am continuously expanding my technical skills by developing projects and learn
         category: 'ai_ml',
         status: 'PROJECT EXPERIENCE',
         description: 'Model interpretability utilizing TreeExplainer for local feature attribution and auditable decisions.',
-        projects: ['Explainable AI Banking Fraud Detection', 'AGENTPAY'],
+        projects: ['Explainable AI Banking Fraud Detection', 'DataCleaning_Visualization_Project-', 'AGENTPAY'],
       },
       {
         id: 'ai-sklearn',
         name: 'Scikit-learn',
         category: 'ai_ml',
         status: 'PROJECT EXPERIENCE',
-        description: 'Feature preprocessing (RobustScaler), classification models, stratified splits, and metric evaluation.',
-        projects: ['ml-predictive-playground', 'AI Project Submission Platform'],
+        description: 'Feature preprocessing (RobustScaler), Random Forest classification, stratified splits, and metric evaluation.',
+        projects: ['DataCleaning_Visualization_Project-', 'AI Project Submission Platform', 'Explainable AI Banking Fraud Detection'],
       },
       {
         id: 'ai-pandas-numpy',
@@ -875,7 +875,7 @@ The long-term goal is to investigate how coordinated AI agents can support compl
       allRepositories: {
         label: 'VIEW ALL REPOSITORIES',
         url: SOCIAL_LINKS.githubRepositories,
-        display: 'All 24 Public Repositories',
+        display: 'All 26 Public Repositories',
         active: true,
       },
       resume: {
@@ -890,8 +890,8 @@ The long-term goal is to investigate how coordinated AI agents can support compl
   },
 
   footer: {
-    copyright: '© 2026 DHARSHAN.SYS. All rights reserved.',
+    copyright: '© 2026 Dharshan S. All rights reserved.',
     lawNotice: 'Built under the Absolute Three-Colour Law: Black (#000000), Silver (#D8D8D8), and Crimson (#DC143C).',
-    systemStatus: 'ALL SYSTEMS NOMINAL • GITHUB VERIFIED REPOSITORIES',
+    systemStatus: 'ALL SYSTEMS NOMINAL • 26 GITHUB PUBLIC REPOSITORIES',
   },
 } as const;

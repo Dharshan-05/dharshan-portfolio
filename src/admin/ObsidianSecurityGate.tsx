@@ -68,7 +68,7 @@ export const ObsidianSecurityGate: React.FC<ObsidianSecurityGateProps> = ({
             <BrandMonogram size="sm" />
             <div>
               <div className="text-sm font-display font-bold text-silver-specular tracking-wider">
-                DHARSHAN<span className="text-crimson-laser">.SYS</span>
+                DHARSHAN <span className="text-crimson-laser">S</span>
               </div>
               <div className="text-[10px] font-mono text-silver-dim tracking-widest uppercase">
                 CONTENT STUDIO // ACCESS GATE
