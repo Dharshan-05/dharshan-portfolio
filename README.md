@@ -12,6 +12,9 @@
 > **LinkedIn:** [https://www.linkedin.com/in/dharshan-s-023560-/](https://www.linkedin.com/in/dharshan-s-023560-/)  
 > **HackerRank:** [https://www.hackerrank.com/profile/dharshan2356](https://www.hackerrank.com/profile/dharshan2356)  
 > **Email:** [dharshansv0007@gmail.com](mailto:dharshansv0007@gmail.com)  
+> **Live Production Deployment:** [https://black-six-rose.vercel.app](https://black-six-rose.vercel.app)  
+> **Vercel Alias:** [https://black-dharshansv20070-7358s-projects.vercel.app](https://black-dharshansv20070-7358s-projects.vercel.app)  
+> **Private Studio:** [https://black-six-rose.vercel.app/#admin](https://black-six-rose.vercel.app/#admin)  
 
 ---
 

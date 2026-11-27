@@ -148,7 +148,19 @@ Result: 100% PASS. Zero forbidden colors detected.
 
 ---
 
-## 6. Operational Recommendations
+## 7. Official Vercel Production Deployment
+- **Project Name:** `black`
+- **Project ID:** `prj_1q9JqQ6AJIpVoNu2G10ZxcJAWu3w`
+- **Connected Git Repository:** `https://github.com/Dharshan-05/dharshan-portfolio` (Production Branch: `main`)
+- **Primary Production Domain:** [https://black-six-rose.vercel.app](https://black-six-rose.vercel.app)
+- **Team Scope Domain:** [https://black-dharshansv20070-7358s-projects.vercel.app](https://black-dharshansv20070-7358s-projects.vercel.app)
+- **Git Branch Domain:** [https://black-git-main-dharshansv20070-7358s-projects.vercel.app](https://black-git-main-dharshansv20070-7358s-projects.vercel.app)
+- **Deployment Status:** `READY` (HTTP 200 OK verified)
+- **Automated CI/CD:** Active on Vercel — all future pushes to `main` branch trigger instant automated production deployments.
+
+---
+
+## 8. Operational Recommendations
 1. **Resume File:** A valid, structured one-page PDF is generated at `public/resume.pdf` based on verified student facts. When a personalized formal PDF is available, replace `public/resume.pdf` with the updated file.
 2. **Audio Autoplay Policies:** Audio synthesizers are initialized on first user interaction (click/touch/toggle) to comply with browser autoplay security restrictions.
 3. **Contact Transmission:** Contact form currently performs client-side validation and simulated dispatch. To connect to an active inbox, link the form action to Formspree, Resend, or a personal webhook endpoint in `src/sections/Contact/ContactForm.tsx`.
