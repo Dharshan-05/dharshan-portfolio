@@ -1,0 +1,118 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Three-Colour Law: Black Family */
+  --c-black-0: #000000;
+  --c-black-1: #050505;
+  --c-black-2: #090909;
+  --c-black-3: #111111;
+  --c-black-4: #191919;
+
+  /* Three-Colour Law: Silver Family */
+  --c-silver-0: #737373;
+  --c-silver-1: #929292;
+  --c-silver-2: #B0B0B0;
+  --c-silver-3: #C4C4C4;
+  --c-silver-4: #D8D8D8;
+  --c-silver-5: #E5E5E5;
+  --c-silver-6: #F0F0F0;
+
+  /* Three-Colour Law: Crimson Family */
+  --c-crimson-0: #720018;
+  --c-crimson-1: #980020;
+  --c-crimson-2: #B30D35;
+  --c-crimson-3: #DC143C;
+  --c-crimson-4: #ED244D;
+
+  /* Material Tokens */
+  --glass-bg: rgba(9, 9, 9, 0.75);
+  --glass-border: rgba(229, 229, 229, 0.12);
+  --glass-crimson-bg: rgba(114, 0, 24, 0.15);
+  --glass-crimson-border: rgba(220, 20, 60, 0.35);
+}
+
+/* Custom Obsidian Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #050505;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #191919;
+  border-radius: 3px;
+  border: 1px solid rgba(229, 229, 229, 0.1);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #DC143C;
+}
+
+/* Smooth Focus Rings */
+:focus-visible {
+  outline: 2px solid #ED244D;
+  outline-offset: 3px;
+}
+
+/* Glass Material Utilities */
+@layer components {
+  .glass-card {
+    background: rgba(9, 9, 9, 0.7);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(229, 229, 229, 0.12);
+    box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.85);
+  }
+
+  .glass-card-hover {
+    transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .glass-card-hover:hover {
+    border-color: rgba(220, 20, 60, 0.45);
+    background: rgba(17, 17, 17, 0.85);
+    box-shadow: 0 15px 35px -10px rgba(220, 20, 60, 0.18);
+  }
+
+  .glass-crimson {
+    background: rgba(114, 0, 24, 0.15);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(220, 20, 60, 0.35);
+  }
+
+  .text-metallic {
+    background: linear-gradient(180deg, #F0F0F0 0%, #C4C4C4 50%, #737373 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .text-crimson-metallic {
+    background: linear-gradient(180deg, #ED244D 0%, #DC143C 50%, #720018 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .crimson-line {
+    height: 1px;
+    background: linear-gradient(90deg, transparent 0%, #DC143C 50%, transparent 100%);
+  }
+
+  .silver-line {
+    height: 1px;
+    background: linear-gradient(90deg, transparent 0%, rgba(229, 229, 229, 0.3) 50%, transparent 100%);
+  }
+}
+
+/* Background grid noise pattern */
+.bg-obsidian-grid {
+  background-size: 40px 40px;
+  background-image: 
+    linear-gradient(to right, rgba(229, 229, 229, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(229, 229, 229, 0.03) 1px, transparent 1px);
+}

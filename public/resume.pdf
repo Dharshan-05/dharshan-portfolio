@@ -1,0 +1,125 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 5 0 R /F11 6 0 R /F13 7 0 R /F16 8 0 R /F24 10 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 1875 >>
+stream
+BT
+/F1 12 Tf
+72 720 Td
+15 TL
+/FF24 22 Tf
+(DHARSHAN S) Tj
+T*
+/FF16 13 Tf
+(AI & Data Science Student  |  Full-Stack Developer) Tj
+T*
+/FF11 10 Tf
+(KPR College of Arts Science and Research  |  Coimbatore, Tamil Nadu, India) Tj
+T*
+/FF11 10 Tf
+(Email: dharshansv0007@gmail.com   |   GitHub: github.com/Dharshan-05) Tj
+T*
+/FF11 10 Tf
+(LinkedIn: linkedin.com/in/dharshan-s-023560-/   |   HackerRank: dharshan2356) Tj
+T*
+/FF13 12 Tf
+(EDUCATION) Tj
+T*
+/FF11 10 Tf
+(Bachelor of Science in Artificial Intelligence & Data Science \(2024-2027\)) Tj
+T*
+/FF11 10 Tf
+(KPR College of Arts Science and Research, Coimbatore, India) Tj
+T*
+/FF13 12 Tf
+(CORE TECHNICAL STACK) Tj
+T*
+/FF11 10 Tf
+(Languages: Java, Python, JavaScript, TypeScript, HTML5, CSS3) Tj
+T*
+/FF11 10 Tf
+(Frontend: React, Next.js, Vite, Tailwind CSS) Tj
+T*
+/FF11 10 Tf
+(Backend: FastAPI, Node.js, Express, Celery, RESTful APIs) Tj
+T*
+/FF11 10 Tf
+(Databases: PostgreSQL, SQLite, Redis, MongoDB, Supabase) Tj
+T*
+/FF11 10 Tf
+(AI & ML: XGBoost, SHAP / TreeSHAP, Scikit-learn, Pandas, NumPy, LLMs, RAG) Tj
+T*
+/FF11 10 Tf
+(Tools & Testing: Git, GitHub, VS Code, Docker, Playwright, MCP) Tj
+T*
+/FF13 12 Tf
+(KEY REPOSITORY PROJECTS \(github.com/Dharshan-05\)) Tj
+T*
+/FF11 10 Tf
+(PayPilot-AI: Governed Autonomous Commerce with APIMatic & PayPal Sandbox) Tj
+T*
+/FF11 10 Tf
+(AGENTPAY: AI-Native Autonomous Commerce with AgentGuard & Razorpay \(Buildathon\)) Tj
+T*
+/FF11 10 Tf
+(FraudGuard XAI: Banking Fraud Detection with XGBoost & SHAP Local Interpretability) Tj
+T*
+/FF11 10 Tf
+(TriMonarch ERP: Resilient Multi-Tenant ERP with Outbox Pattern & Holt-Winters AI) Tj
+T*
+/FF11 10 Tf
+(DealFlow360: Intelligent Deal Governance Platform with 452 Automated Tests) Tj
+T*
+/FF11 10 Tf
+(JANSETU: Multilingual Civic Digital Twin & Silent Need Detection Grid) Tj
+T*
+/FF13 12 Tf
+(STATEMENT) Tj
+T*
+/FF11 10 Tf
+(I BUILD. I EXPLORE. I ENGINEER.) Tj
+T*
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+8 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+10 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000286 00000 n 
+0000002212 00000 n 
+0000002282 00000 n 
+0000002352 00000 n 
+0000002427 00000 n 
+0000000000 00000 f 
+0000002497 00000 n 
+trailer
+<< /Size 11 /Root 1 0 R >>
+startxref
+2573
+%%EOF
