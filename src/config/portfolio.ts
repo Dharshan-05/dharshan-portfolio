@@ -63,7 +63,7 @@ export const PORTFOLIO_CONFIG = {
     preferredStatement: 'I BUILD. I EXPLORE. I ENGINEER.',
     positioningLine: 'BUILDING SCALABLE FULL-STACK APPLICATIONS. EXPLORING MACHINE LEARNING. ENGINEERING EXPLAINABLE AI SYSTEMS.',
     heroDescription: 'An AI & Data Science student exploring the intersection of full-stack engineering, machine learning and intelligent software systems.',
-    websiteTitle: 'DHARSHAN.SYS — Dharshan S | Full-Stack & AI Developer',
+    websiteTitle: 'DHARSHAN.SYS — The Obsidian Archive | Dharshan S | Full-Stack & AI Developer',
   },
 
   about: {

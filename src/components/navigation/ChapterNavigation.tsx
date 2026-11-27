@@ -97,12 +97,17 @@ export const ChapterNavigation: React.FC<ChapterNavigationProps> = ({
             aria-label="DHARSHAN.SYS Home"
           >
             <BrandMonogram size="sm" showPulse={false} />
-            <div className="flex flex-col">
-              <span className="font-display font-bold text-sm tracking-wider text-silver-bright group-hover:text-silver-specular transition-colors">
-                DHARSHAN<span className="text-crimson-vibrant">.SYS</span>
-              </span>
-              <span className="text-[10px] font-mono text-silver-muted tracking-widest hidden sm:inline-block">
-                THE OBSIDIAN ARCHIVE
+            <div className="flex flex-col justify-center">
+              <div className="flex items-center gap-2">
+                <span className="font-display font-bold text-sm sm:text-base tracking-wider text-silver-bright group-hover:text-silver-specular transition-colors">
+                  DHARSHAN<span className="text-crimson-vibrant">.SYS</span>
+                </span>
+                <span className="hidden sm:inline-flex items-center px-1.5 py-0.5 rounded border border-silver-dim/30 bg-black-surface/90 text-[9px] font-mono font-medium text-silver-subtle tracking-widest uppercase">
+                  THE OBSIDIAN ARCHIVE
+                </span>
+              </div>
+              <span className="text-[10px] font-mono text-silver-dim tracking-wider hidden md:block">
+                Dharshan S // AI & Full-Stack Developer
               </span>
             </div>
           </a>
@@ -199,9 +204,14 @@ export const ChapterNavigation: React.FC<ChapterNavigationProps> = ({
           <div className="flex items-center justify-between border-b border-silver-dim/20 pb-4">
             <div className="flex items-center gap-3">
               <BrandMonogram size="sm" showPulse={false} />
-              <span className="font-display font-bold text-sm tracking-wider text-silver-bright">
-                DHARSHAN<span className="text-crimson-vibrant">.SYS</span>
-              </span>
+              <div className="flex flex-col">
+                <span className="font-display font-bold text-sm tracking-wider text-silver-bright">
+                  DHARSHAN<span className="text-crimson-vibrant">.SYS</span>
+                </span>
+                <span className="text-[10px] font-mono text-silver-muted tracking-widest uppercase">
+                  THE OBSIDIAN ARCHIVE
+                </span>
+              </div>
             </div>
             <button
               type="button"

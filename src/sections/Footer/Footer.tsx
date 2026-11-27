@@ -26,12 +26,15 @@ export const Footer: React.FC = () => {
           {/* Brand Monogram & Title */}
           <div className="flex items-center gap-4">
             <BrandMonogram size="md" />
-            <div>
-              <div className="font-display font-bold text-lg text-silver-specular tracking-wider">
-                DHARSHAN<span className="text-crimson-vibrant">.SYS</span>
+            <div className="space-y-1">
+              <div className="font-display font-bold text-lg sm:text-xl text-silver-specular tracking-wider flex items-center gap-2">
+                <span>DHARSHAN<span className="text-crimson-vibrant">.SYS</span></span>
               </div>
-              <div className="text-xs font-mono text-silver-muted tracking-widest">
-                THE OBSIDIAN ARCHIVE // 2026 EDITION
+              <div className="text-xs font-mono text-silver-muted tracking-widest flex items-center gap-2">
+                <span className="text-crimson-laser font-bold">//</span>
+                <span>THE OBSIDIAN ARCHIVE</span>
+                <span className="text-silver-dim">•</span>
+                <span>2026 EDITION</span>
               </div>
             </div>
           </div>

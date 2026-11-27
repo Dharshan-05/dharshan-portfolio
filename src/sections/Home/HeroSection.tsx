@@ -34,11 +34,18 @@ export const HeroSection: React.FC = () => {
         <div className="lg:col-span-7 flex flex-col justify-center space-y-6 sm:space-y-8 text-left">
           
           {/* Eyebrow Label & Telemetry Badge */}
-          <div className="inline-flex items-center gap-2.5 px-3 py-1 rounded-full border border-silver-dim/20 bg-black-deep/60 backdrop-blur-md w-fit">
-            <span className="w-2 h-2 rounded-full bg-crimson-vibrant animate-pulse" />
-            <span className="text-xs font-mono tracking-widest text-silver-subtle uppercase">
-              STUDENT DEVELOPER • AI & DATA SCIENCE
-            </span>
+          <div className="flex flex-wrap items-center gap-2.5">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-silver-dim/20 bg-black-deep/60 backdrop-blur-md">
+              <span className="w-2 h-2 rounded-full bg-crimson-vibrant animate-pulse" />
+              <span className="text-xs font-mono tracking-widest text-silver-subtle uppercase">
+                STUDENT DEVELOPER • AI & DATA SCIENCE
+              </span>
+            </div>
+            <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full border border-crimson-laser/30 bg-crimson-dark/20 text-xs font-mono text-silver-bright">
+              <span className="text-crimson-laser font-bold">DHARSHAN.SYS</span>
+              <span className="text-silver-dim">/</span>
+              <span className="text-silver-subtle text-[11px] tracking-wider uppercase">THE OBSIDIAN ARCHIVE</span>
+            </div>
           </div>
 
           {/* Master Name Headline */}
